@@ -1,24 +1,24 @@
 {
   "compiler": {
-    "baseRevision": "f7d29bd9",
-    "binarySha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-    "hasLocalSourceChanges": true
+    "baseRevision": "3cbdfd53",
+    "binarySha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+    "hasLocalSourceChanges": false
   },
   "machine": {
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "logicalCpus": 8,
-    "memoryGiB": 15.6,
-    "os": "Linux-7.0.0-1014-azure-x86_64-with-glibc2.39",
-    "node": "v20.19.0"
+    "cpu": "Apple M3 Pro",
+    "logicalCpus": 12,
+    "memoryGiB": 18,
+    "os": "darwin-27.2.0-arm64",
+    "node": "v26.13.0"
   },
   "lilscript": [
     {
       "library": "motionlil",
       "objective": "raw",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/configs/motionlil-raw.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-motionlil-ir6geo/lilscript-raw.toml",
         "--target",
         "js-module",
         "--mode",
@@ -26,29 +26,31 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/artifacts/motionlil/raw",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-motionlil-ir6geo/out-compat-raw",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 8.179954224993708,
+      "wallSeconds": 96.84319325,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "14f218bbc3e65869c396f734f1753b7f8b4c1c80aecdafadf80b95efa3dd8b96",
-      "measuredAt": "2026-10-03T14:57:36.332992+00:00",
-      "outputSha256": "83c05a477046dcfa62ffa814a6d37f7dc6566a36034f33d26bd061f7c5cfdb83",
-      "raw": 114011
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "cdfe81cd9e62091bd59d9bc8fbde8f2857c327e5c4441e3f46a20f3cbaf70123",
+      "measuredAt": "2026-11-28T11:33:31.901Z",
+      "outputSha256": "d09ecc619f8ffd4c6850c60c5bb12df6d7436f4c07ea23b36371ec087addd2c8",
+      "raw": 112479,
+      "gzip9": 41590,
+      "brotli11": 36787
     },
     {
       "library": "motionlil",
       "objective": "gzip",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/configs/motionlil-gzip.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-motionlil-ir6geo/lilscript-gzip.toml",
         "--target",
         "js-module",
         "--mode",
@@ -56,29 +58,31 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/artifacts/motionlil/gzip",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-motionlil-ir6geo/out-compat-gzip",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 7.578954041004181,
+      "wallSeconds": 83.99558512499999,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "2d32f9bd3df4ed535ecf9da5011f0d2845477186ddd1f86003230f59bbca9ad6",
-      "measuredAt": "2026-10-03T14:57:43.929677+00:00",
-      "outputSha256": "457388f63c308c9db4735842cbd1c778527c1148f3aea47abd855cf9abce2084",
-      "raw": 121680
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "7a5e42a8067fceafdb15edae2c4f97829c9c44479e0fcbe66c670def2e74b38d",
+      "measuredAt": "2026-11-28T11:33:31.901Z",
+      "outputSha256": "0ca3c594b556e2ef0fbb3162ecb1a747ac30f4ca2da2e89750d94aa89f859d67",
+      "raw": 119595,
+      "gzip9": 40785,
+      "brotli11": 35796
     },
     {
       "library": "motionlil",
       "objective": "brotli",
       "command": [
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/bin/lilscript",
+        "/Users/yeargun/lilscript/target/release/lilscript",
         "--config",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/configs/motionlil-brotli.toml",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-motionlil-ir6geo/lilscript-brotli.toml",
         "--target",
         "js-module",
         "--mode",
@@ -86,21 +90,23 @@
         "--jobs",
         "1",
         "--out-dir",
-        "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/artifacts/motionlil/brotli",
+        "/var/folders/vf/53n3jwf51hn88prktllrbjcc0000gn/T/lil-fleet-motionlil-ir6geo/out-compat-brotli",
         "--explain",
         "json",
         "--cache",
         "off",
         "--logical-work",
-        "2000000000"
+        "16000000000"
       ],
-      "wallSeconds": 9.532530111988308,
+      "wallSeconds": 152.814409958,
       "returncode": 0,
-      "compilerSha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-      "configSha256": "fd5db1f31fc9951b90b02a1e547b6e858405cd18830669564fb3d1dc2dda02e0",
-      "measuredAt": "2026-10-03T14:57:53.479469+00:00",
-      "outputSha256": "1fbd733674e6813f918d6233b9e350c4a6628c91076abdb1fbbfb28c4e346852",
-      "raw": 121062
+      "compilerSha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+      "configSha256": "b3d6f782a4d4ac0922db6a5326dc3a24dba098cafe93c9f1f7970bf895fbe866",
+      "measuredAt": "2026-11-28T11:33:31.901Z",
+      "outputSha256": "5b8f1e985015b1fc913bbc299c4d5442ad94136e9d55dc916809ad9a82b13faa",
+      "raw": 120002,
+      "gzip9": 41211,
+      "brotli11": 36093
     }
   ],
   "upstream": {
